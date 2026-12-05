@@ -1,5 +1,18 @@
 # ppt-studio
 
+<!-- techdou-show:begin -->
+
+![ppt-studio — 离线制作并导出演示文稿](.github/readme/techdou-show.webp)
+
+在本地把大纲或素材排成演示文稿。PPTD 工作流可以交付可继续编辑的项目目录及 PowerPoint 文件。
+
+**可以这样问**
+
+> 用 PPTD 工作流把这份课程大纲做成课件，交付可编辑的项目目录和 PPTX 文件。
+
+<!-- techdou-show:end -->
+
+
 全离线的 PPT / 课件 / 海报制作 skill。内置 python-pptx 本地引擎生成 `.pptx`，以 PPTD（YAML 语法）为中间格式，配合本机 PowerPoint COM 导出逐页截图做视觉 QA，附带零 npm 依赖的本地浏览器查看器。全链路无网络、无登录、无云服务依赖。
 
 主要面向 AI coding agent 使用（`SKILL.md` 是 agent 的入口文档），也可以作为 Python 脚本库单独调用。
